@@ -1,4 +1,6 @@
-BREW launch parameters are same as AQL parameters with extra which are described in table below
+# Launch parameters
+
+BREW launch parameters are same as [AQL parameters](../AQL-System/Launch parameters) with extra which are described in table below
 
 | Parameter | Meaning |
 | ------ | ------ |

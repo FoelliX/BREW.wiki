@@ -1,4 +1,6 @@
-To load benchmark, click "File" -> "Open.." and choose benchmark. You can also add  another benchmark ("Add..")
+# Load & execute benchmark
+
+To load a benchmark, click "File" -> "Open.." and choose benchmark. You can also add  another benchmark ("Add..")
 
 After loading, select active cases. Cases can be combined in column "Combine with IDs".
 
