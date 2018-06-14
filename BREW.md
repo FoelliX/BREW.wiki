@@ -1,6 +1,6 @@
 # BREW
 
-[Launch parameters](launch_parameters.md)
+[Launch parameters](launch_parameters)
 
 [Configuration](configuration.md)
 
