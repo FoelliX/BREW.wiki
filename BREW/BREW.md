@@ -1,12 +1,17 @@
-# BREW
+# Benchmark Refinement and Execution Wizard (BREW)
 
-[Runthrough](Runthrough)
-
-[Launch parameters](Launch parameters)
-
+## Tutorials
+[Runthrough](Runthrough)  
+[Launch parameters](Launch_parameters)  
 [Configuration](Configuration)
 
-[Setup a benchmark](Setup a benchmark)
+---
 
-[Load & execute benchmark](Load & execute benchmark)
+[Benchmarking](Benchmarking)  
+[Setup/Load/Execute](Setup_Load_Execute)  
+[Evaluation](Evaluation)  
+[Load AQL-System results](Load_results)
 
+---
+
+[FAQ](FAQ)
