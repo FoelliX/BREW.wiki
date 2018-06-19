@@ -1,6 +1,7 @@
 # Menu
 * **[BREW](BREW)**
     * [Runthrough](Runthrough)
+	* [Install & Compile](Install_Compile)
     * [Launch parameters](Launch_parameters)
     * [Configuration](Configuration)
     * [Benchmarking](Benchmarking)

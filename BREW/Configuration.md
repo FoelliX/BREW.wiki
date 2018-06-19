@@ -1,3 +1,4 @@
 # Configuration
 
-Configuration for BREW is the same as for AQLSystem which is described [here](../AQL-System/Configuration).
+Configuring BREW works just as configuring the underlying AQL-System.  
+Therefore, we refer to the [configuration tutorial](https://github.com/FoelliX/AQL-System/wiki/Configuration) of the AQL-System.
