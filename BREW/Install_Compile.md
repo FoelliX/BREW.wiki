@@ -13,9 +13,9 @@ To compile BREW by yourself follow these steps:
   - Replace the AQL-System dependency with the following:
 ```xml
 <dependency>
-		<groupId>de.foellix</groupId>
-		<artifactId>AQL-System</artifactId>
-		<version>1.1.1</version>
+	<groupId>de.foellix</groupId>
+	<artifactId>AQL-System</artifactId>
+	<version>1.1.1</version>
 </dependency>
 ```
 - Build the Maven project by:
