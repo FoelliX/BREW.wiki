@@ -1,7 +1,7 @@
 # Evaluation of Benchmarks
 After executing a benchmark successfully, the result should look like:
 
-[![statistics](../images/statistics.png)](../images/statistics.png)
+[![statistics](https://raw.githubusercontent.com/wiki/FoelliX/BREW/images/statistics.png)](https://raw.githubusercontent.com/wiki/FoelliX/BREW/images/statistics.png)
 
 - Legend:
   - A *red*, *green* row indicates a *failed*, *successful* benchmark case, respectively.
@@ -12,4 +12,4 @@ After executing a benchmark successfully, the result should look like:
   - Press *V* or click on *Show in Viewer* (magnifying glass in the toolbar) to review the expected and actual result.
     - *(optional)* Switch to the graphical representation on both sides in order to get a better overview.
 
-[![compare](../images/compare.png)](../images/compare.png)
+[![compare](https://raw.githubusercontent.com/wiki/FoelliX/BREW/images/compare.png)](https://raw.githubusercontent.com/wiki/FoelliX/BREW/images/compare.png)

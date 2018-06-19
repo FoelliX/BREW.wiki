@@ -68,8 +68,8 @@ java -jar BREW-1.1.1.jar -config config_amandroid.xml -d detailed -gui
   - Navigate to and select `DirectLeak1.apk`
 12. Click on *Next* (Green Right-Arrow in the toolbar)
 13. Click on *Preselect source & sinks based on SuSi*  
-  ![SuSi](../images/SuSi.png)
+  ![SuSi](https://raw.githubusercontent.com/wiki/FoelliX/BREW/images/SuSi.png)
 14. Click on *Next* again
 15. Click on "Run"  
-![Run](../images/run.png)
+  ![Run](https://raw.githubusercontent.com/wiki/FoelliX/BREW/images/run.png)
 16. Wait for the result and inspect it!
