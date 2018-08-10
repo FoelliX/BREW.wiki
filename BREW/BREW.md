@@ -16,4 +16,8 @@ The Benchmark Refinement and Execution Wizard (BREW) can be used to do what the 
 
 ---
 
+[Fully load ReproDroid benchmarks](ReproDroid)
+
+---
+
 [FAQ](FAQ)
