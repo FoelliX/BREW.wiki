@@ -1,0 +1,19 @@
+# Fully load a ReproDroid benchmark
+- Download the latest BREW release: [https://github.com/FoelliX/BREW/releases](https://github.com/FoelliX/BREW/releases)
+- Download a ReproDroid benchmark: [https://FoelliX.github.io/ReproDroid](https://FoelliX.github.io/ReproDroid)
+	- e.g. the refined benchmark version of DroidBench 3.0: [https://uni-paderborn.sciebo.de/s/ZmlRvtzI6pVYHVP/download?path=%2Fbenchmarks&files=DroidBench30.zip](https://uni-paderborn.sciebo.de/s/ZmlRvtzI6pVYHVP/download?path=%2Fbenchmarks&files=DroidBench30.zip)
+- Extract both downloaded archives: Let us assume ``%BREW%`` and ``%benchmark%`` refer to the respective extracted archives.
+- Choose the tool for which you want to load the benchmark (for this example we assume it is Amandroid).
+- Copy %benchmark%/results/Amandroid/data to %BREW%/data
+- Start BREW with
+	- [config_toolset1.xml](https://raw.githubusercontent.com/FoelliX/ReproDroid/master/config_toolset1.xml) (for Amandroid, DroidSafe, FlowDroid and IccTA)
+	- [config_toolset2.xml](https://raw.githubusercontent.com/FoelliX/ReproDroid/master/config_toolset2.xml) (for DIALDroid and DidFail)
+- Click on *Next* (Green rightarrow in the toolbar)
+- Click on *Directory (Ignore parent directory)*
+- Select the ``%benchmark%/benchmark/apks`` directory
+- If any warnings appear, just click *OK*
+- Click on *Next* (Green rightarrow in the toolbar) again
+- Click *Yes*
+- Inspect the fully loaded benchmark result
+	- The lower *Statistics* pane shows general information such as precision, recall and F-measure
+	- Individual results can be reviewed by selecting a case and clicking on *Show in Viewer* (magnifying glass in toolbar) or pressing *v*.
