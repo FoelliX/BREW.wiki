@@ -4,7 +4,7 @@
 	- e.g. the refined benchmark version of DroidBench 3.0: [https://uni-paderborn.sciebo.de/s/ZmlRvtzI6pVYHVP/download?path=%2Fbenchmarks&files=DroidBench30.zip](https://uni-paderborn.sciebo.de/s/ZmlRvtzI6pVYHVP/download?path=%2Fbenchmarks&files=DroidBench30.zip)
 - Extract both downloaded archives: Let us assume ``%BREW%`` and ``%benchmark%`` refer to the respective extracted archives.
 - Choose the tool for which you want to load the benchmark (for this example we assume it is Amandroid).
-- Copy %benchmark%/results/Amandroid/data to %BREW%/data
+- Copy `%benchmark%/results/Amandroid/data` to `%BREW%/data`
 - Start BREW with
 	- [config_toolset1.xml](https://raw.githubusercontent.com/FoelliX/ReproDroid/master/config_toolset1.xml) (for Amandroid, DroidSafe, FlowDroid and IccTA)
 	- [config_toolset2.xml](https://raw.githubusercontent.com/FoelliX/ReproDroid/master/config_toolset2.xml) (for DIALDroid and DidFail)

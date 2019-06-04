@@ -4,8 +4,10 @@
 	OR
 	- Click on *Load Folder..* and select a directory containing a set of apps
 - Deselect testcases you do not want to run.
-- To build an inter App testcase activate the initial app and enter all other apps' IDs in the last column (*Combine with IDs*). Deactivate the other apps.
-  ![select&combine](https://raw.githubusercontent.com/wiki/FoelliX/BREW/images/selectcombine.png)
+- To build an inter-app testcase activate the initial app and enter all other apps' IDs in the last column (*Combine with IDs*). Deactivate the other apps.
+
+![select&combine](https://raw.githubusercontent.com/wiki/FoelliX/BREW/images/selectcombine.png)
+
 - Click on *Next* (Green Right-Arrow in the toolbar)
 - On the next screen specify which statements are sources and sinks. There exist two options to do so:
   - manually by selecting the checkboxes  

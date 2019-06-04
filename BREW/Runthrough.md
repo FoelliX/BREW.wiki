@@ -12,31 +12,30 @@ The following instructions deal with the installation of BREW. Along with that A
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <config>
-		<androidPlatforms>/path/to/android/platforms/</androidPlatforms>
-		<maxMemory>8</maxMemory>
-		<tools>
-			<tool name="Amandroid" version="1">
-				<priority>1</priority>
-
-				<path>/path/to/Amandroid</path>
+	<androidPlatforms>/path/to/android/platforms/</androidPlatforms>
+	<maxMemory>8</maxMemory>
+	<tools>
+		<tool name="Amandroid" version="1">
+			<priority>1</priority>
+			<execute>
 				<run>/path/to/Amandroid/aqlRun.sh %APP_APK% %MEMORY%</run>
 				<result>/path/to/Amandroid/outputPath/%APP_APK_FILENAME%/result/AppData.txt</result>
-
-				<questions>IntraAppFlows</questions>
 				<instances>0</instances>
 				<memoryPerInstance>4</memoryPerInstance>
-
-				<runOnExit>/path/to/BREW/flushMemory.sh</runOnExit>
-				<runOnAbort>/path/to/BREW/killpid.sh %PID%</runOnAbort>
-			</tool>
-		</tools>
+			</execute>
+			<path>/path/to/Amandroid</path>
+			<questions>IntraAppFlows</questions>
+			<runOnExit>/path/to/BREW/flushMemory.sh</runOnExit>
+			<runOnAbort>/path/to/BREW/killpid.sh %PID%</runOnAbort>
+		</tool>
+	</tools>
 </config>
 ```
   - Adjust the path to the Android SDK’s platforms directory (`<androidPlatforms>/path/to/android/platforms/</androidPlatforms>`)
   - Adjust the path for Amandroid (`<path>/path/to/Amandroid</path>`) (The directory should contain the previously downloaded .jar file.)
   - Use the same path in `<run>` and `<result>`
   - Adjust the path to flushMemory.sh and killpid.sh to the path of BREW in `<runOnExit>` and `<runOnAbort>`.
-  - Lastly adjust `<maxMemory>` and `<memoryPerInstance>`. The latter has to be less than or equal to the first value. Both values are given in gigabytes. (If sufficient memory is provided a tool might be executed multiple times in parallel.)
+  - Lastly adjust `<maxMemory>` and `<memoryPerInstance>`. The latter has to be less than or equal to the first value. Both values are given in gigabytes. (If sufficient memory is provided, a tool might be executed multiple times in parallel.)
 5. Make `flushMemory.sh` and `killpid.sh`, located in BREW directory, executeable:
 ```bash
 chmod u+x flushMemory.sh killpid.sh
@@ -60,7 +59,7 @@ chmod u+x aqlRun.sh
 10. Finally, launch BREW
 ```bash
 cd /path/to/BREW
-java -jar BREW-1.1.1.jar -config config_amandroid.xml -d detailed -gui
+java -jar BREW-1.2.0.jar -config config_amandroid.xml -d detailed -gui
 ```
 11. Load the app
   - Open the *File* menu
