@@ -59,7 +59,7 @@ chmod u+x aqlRun.sh
 10. Finally, launch BREW
 ```bash
 cd /path/to/BREW
-java -jar BREW-1.2.0.jar -config config_amandroid.xml -d detailed -gui
+java -jar BREW-1.2.0.jar -config config_amandroid.xml -d detailed
 ```
 11. Load the app
   - Open the *File* menu
