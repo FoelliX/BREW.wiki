@@ -10,8 +10,6 @@
         * [Load AQL-System results](Load_results)
 	* [ReproDroid](ReproDroid)
 
-  
-* **[BREW 1.2.0](BREW)**
-	* [Improvements](Improvements)
 ---
-* **[FAQ](FAQ)**
+
+* **[Changelog](Changelog)**
